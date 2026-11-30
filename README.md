@@ -1,11 +1,6 @@
 
 ```javascript
-const aboutMe = {
-   code: [Go, Python, Rust],
-   stack: ["LLMs", "MCP", "AI Agents"],
-   work: ["Building AI-native applications"],
-   sign: "Less hype, more intelligence. Ship what matters.",
-};
+AI × Web3 探索者 ｜ Python / Go 主力，习惯把新想法写成能跑的东西
 ```
 
 
