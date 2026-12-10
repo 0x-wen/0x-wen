@@ -1,6 +1,6 @@
 
 ```javascript
-AI × Web3 Builder ｜ Python / Go 核心开发者，专注技术创新与产品工程化落地
+AI × Web3 Builder ｜ Python / Go 开发者，专注技术创新与产品工程化落地
 ```
 
 
