@@ -1,6 +1,6 @@
 
 ```javascript
-AI × Web3 探索者 ｜ Python / Go 主力，习惯把新想法写成能跑的东西
+AI × Web3 Builder ｜ Python / Go 核心开发者，专注技术创新与产品工程化落地
 ```
 
 
